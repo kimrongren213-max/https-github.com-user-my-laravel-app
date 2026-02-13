@@ -1,0 +1,51 @@
+
+  GET|HEAD        / home ??? PostController@hom???
+  POST            _boost/browser-logs ???
+  GET|HEAD        admin/login login ??? AuthControlle???
+  POST            admin/login login.submit ??? AuthContr???
+  GET|HEAD        admin/upload admin.upload ??? PostContr???
+  POST            admin/upload admin.store ??? PostCont???
+  GET|HEAD        dashboard dashboard ??? POSController@???
+  GET|HEAD        employees employees.index ??? EmployeesControl???
+  POST            employees employees.store ??? EmployeesControl???
+  GET|HEAD        employees/create employees.create ??? EmployeesC???
+  GET|HEAD        employees/{employee} employees.show ??? Empl???
+  PUT|PATCH       employees/{employee} employees.update ??? Employ???
+  DELETE          employees/{employee} employees.destroy ??? Employe???
+  GET|HEAD        employees/{employee}/edit employees.edit  ???
+  ANY             home Illuminate\Routing ??? RedirectContro???
+  POST            logout logout ??? AuthController@???
+  GET|HEAD        members members.index ??? MemberControlle???
+  POST            members members.store ??? MemberControlle???
+  GET|HEAD        members/create members.create ??? MemberCon???
+  GET|HEAD        members/{member} members.show ??? Membe???
+  PUT|PATCH       members/{member} members.update ??? MemberC???
+  DELETE          members/{member} members.destroy ??? MemberCo???
+  GET|HEAD        members/{member}/edit members.edit ??? ???
+  GET|HEAD        pos pos.index ??? POSController@in???
+  POST            pos/sale pos.sale ??? POSController???
+  GET|HEAD        products user.products ??? PostControll???
+  POST            products products.store ??? ProductControll???
+  GET|HEAD        products/create products.create ??? ProductCo???
+  GET|HEAD        products/{product} products.show ??? Prod???
+  PUT|PATCH       products/{product} products.update ??? Produc???
+  DELETE          products/{product} products.destroy ??? Product???
+  GET|HEAD        products/{product}/edit products.edit  ???
+  GET|HEAD        promotions user.promotions ??? PostController@???
+  POST            promotions promotions.store ??? PromotionContro???
+  GET|HEAD        promotions/create promotions.create ??? Promotion???
+  GET|HEAD        promotions/{promotion} promotions.show ??? Pr???
+  PUT|PATCH       promotions/{promotion} promotions.update ??? Prom???
+  DELETE          promotions/{promotion} promotions.destroy ??? Promo???
+  GET|HEAD        promotions/{promotion}/edit promotions.edit???
+  GET|HEAD        reports/members reports.members ??? ReportControlle???
+  GET|HEAD        reports/members/excel reports.members.excel ??? ReportC???
+  GET|HEAD        reports/members/pdf reports.members.pdf ??? ReportC???
+  GET|HEAD        settings settin???
+  GET|HEAD        shop user.products ??? PostController@i???
+  GET|HEAD        shop/promotions user.promotions ??? PostContro???
+  GET|HEAD        storage/{path} ???
+  GET|HEAD        up 
+
+ Showing [47] routes
+
